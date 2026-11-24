@@ -17,7 +17,7 @@ configs/lab01/
             └── lab01.conf
 ```
 
-The two Juniper files are sanitized Junos `set`-format baselines for the
+The two Juniper files are sanitized JunOS `set`-format baselines for the
 physical switches `BG02-SW03` and `BG02-SW04`. Credentials are intentionally
 omitted and must be configured through the approved secure deployment process.
 
