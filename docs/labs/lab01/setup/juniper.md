@@ -3,7 +3,7 @@
 | Property | Value |
 | --- | --- |
 | Switch | Juniper EX3300-24P |
-| Iventory IDs | SW03, SW04 |
+| Inventory IDs | SW03, SW04 |
 | Hostnames | BG02-SW03, BG02-SW04 |
 | JunOS Version | 12.3R6.6 |
 | Chassis Serial # | GE0214504728 |
