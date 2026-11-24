@@ -10,3 +10,4 @@
 | RB06 | [Student SSH Failure](./student-ssh-failure.md) | SSH, SRV |
 | RB07 | [Access Switch / Uplink Failure](./uplink-failure.md) | Lab Ops |
 | RB08 | [Duplicate / Invalid IP Address](./invalid-ip.md) | IPv4 |
+| RB09 | [Lab02 Deployment Bag Initialization](./lab02-setup-guide.md) | Deployment |
